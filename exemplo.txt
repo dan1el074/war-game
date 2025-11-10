@@ -1,0 +1,54 @@
+--- Cadastrando Territorio 1 ---
+Nome do Territorio: America
+Cor do Exercito (ex: Azul, Verde): Azul
+Numero de Tropas: 3
+
+--- Cadastrando Territorio 2 ---
+Nome do Territorio: Europa
+Cor do Exercito (ex: Azul, Verde): Verde
+Numero de Tropas: 2
+
+--- Cadastrando Territorio 3 ---
+Nome do Territorio: Africa
+Cor do Exercito (ex: Azul, Verde): Vermelho
+Numero de Tropas: 5
+
+Cadastro inicial concluido com sucesso!
+
+
+============================================
+        MAPA DO MUNDO - ESTADO ATUAL
+============================================
+
+1. America (Exercito Azul, Tropas: 3)
+2. Europa (Exercito Verde, Tropas: 2)
+3. Africa (Exercito Vermelho, Tropas: 5)
+
+--- FASE DE ATAQUE ---
+Escolha o territorio atacante (1 a 5, ou 0 para sair): 2
+Escolha o territorio defensor: 1
+
+--- RESULTADO DA BATALHA ---
+O atacante Europa rolou um dado e tirou: 5
+O defendor America rolou um dado e tirou: 3
+VITORIA DO ATAQUE! O defensor perdeu 1 tropa.
+
+*********** Pause ***********
+
+
+============================================
+        MAPA DO MUNDO - ESTADO ATUAL
+============================================
+
+1. America (Exercito Azul, Tropas: 3)
+2. Europa (Exercito Verde, Tropas: 2)
+3. Africa (Exercito Vermelho, Tropas: 5)
+
+--- FASE DE ATAQUE ---
+Escolha o territorio atacante (1 a 5, ou 0 para sair): 
+
+[...]
+
+CONQUISTA! O territorio America foi dominado pelo Exercito Verde!
+
+*********** Pause ***********
